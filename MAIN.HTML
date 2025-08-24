@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLOR FLIPPEr</title>
+    
+    <style>
+        body{
+            text-align: center;
+            padding-top: 100px;
+              transition: background-color 0.5s ease;
+              justify-content: center;
+              align-items: center;
+              margin:0px;
+              display: flex;
+
+        
+    }
+    .container{
+        background-color: rgb(250, 216, 216);
+        padding:70px;
+        border-radius: 20px;
+        width: 500px;
+        text-align: center;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+         transition: box-shadow 0.3s ease;
+      
+        
+    }
+    .container:hover{
+        transform: scale(1.05);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+     }
+        button{
+            border-radius: 15px;
+            width:200px;
+            height: 60px;
+            margin:5px;
+             transition: transform 0.2s ease, box-shadow 0.2s ease;
+             font-family: 'Courier New', Courier, monospace;
+             cursor: pointer;
+             font-size: 20px;
+             font-weight: bold;
+             
+            
+        }
+        h3{
+            font-size: 30px;
+            margin-bottom: 20px;
+            color:#333;
+            letter-spacing: 2px;
+            text-decoration: dotted;
+            text-shadow: #333;
+            font-weight: bold;
+      
+
+        }
+     .green{
+        background-color: rgb(41, 110, 41);
+     }
+     .red{
+        background-color: red;
+     }
+     .blue{
+        background-color: blue;
+     }
+     button:hover{
+        transform: scale(1.05);
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+     }
+    </style>
+</head>
+<body> 
+    <div class="container">
+    <h3>Color Flippet</h3>
+    <BUTTON class="green" onclick="setcolor('green')">GREEN</BUTTON>
+    <BUTTON class="red" onclick="setcolor('red')">RED</BUTTON>
+    <BUTTON class="blue" onclick="setcolor('blue')">BLUE</BUTTON>
+    <BUTTON class="random" onclick="random()">RANDOM</BUTTON>
+    </div>
+  
+    <script>
+        const body= document.getElementsByTagName("body")[0]
+        
+        function setcolor(name){
+            body.style.backgroundColor = name;ss
+        }
+        setcolor("green");
+        setcolor("purple");
+
+        function random(){
+            const red= Math.round( Math.random()*255)
+             const blue= Math.round( Math.random()*255)
+              const green= Math.round( Math.random()*255)
+
+              const color=`rgb(${red},${green},${blue})`
+              body.style.backgroundColor=color;
+
+        }
+        </script>
+         
+
+</body>
+</html>
